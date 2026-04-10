@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Deeply Personal Journey | For My Dearest</title>
+    <meta
+      name="description"
+      content="A romantic and intimate experience designed to reveal a special surprise."
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Great+Vibes&family=Outfit:wght@200;300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="overlay-glow"></div>
+    <div class="background-texture"></div>
+
+    <main class="main-container">
+      <section class="screen active" id="start-screen">
+        <h1 class="logo-text">Velvet Hearts</h1>
+        <p class="intro-text">Do you remember the night we shared?</p>
+        <button class="btn-primary" id="start-btn">
+          Begin the Revelations
+        </button>
+      </section>
+
+      <section class="screen" id="question-1">
+        <div class="glass-card">
+          <h2 class="form-title">The First Secret</h2>
+          <div class="input-group">
+            <label for="netflix-profile"
+              >What's our Netflix profile name? (Where we watched
+              recently)</label
+            >
+            <input
+              type="text"
+              id="netflix-profile"
+              placeholder="Enter the secret name..."
+            />
+          </div>
+          <p id="error-1" class="error-msg"></p>
+          <button class="btn-primary" id="submit-1">Unlock Next Step</button>
+        </div>
+      </section>
+
+      <section class="screen" id="question-2">
+        <div class="glass-card">
+          <h2 class="form-title">The Key</h2>
+          <div class="input-group">
+            <label for="profile-password"
+              >Then what's the password of the profile?</label
+            >
+            <input
+              type="password"
+              id="profile-password"
+              placeholder="The silent key..."
+            />
+          </div>
+          <p id="error-2" class="error-msg"></p>
+          <button class="btn-primary" id="submit-2">Final Reveal</button>
+        </div>
+      </section>
+
+      <section class="screen" id="scratch-screen">
+        <div class="reveal-container">
+          <h2 class="reveal-title">Scratch to Reveal Our Moment</h2>
+          <div class="scratch-canvas-container">
+            <canvas id="scratch-canvas"></canvas>
+            <div class="reward-image-container">
+              <img
+                id="reward-image"
+                src="./ishu-ps-real.png"
+                alt="Our Romantic Moment"
+              />
+            </div>
+          </div>
+          <p class="instruction">
+            Use your finger or mouse to peel away the veil...
+          </p>
+          <button id="download-btn" class="btn-primary" style="display: none; margin-top: 2rem;">Download Our Moment</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
